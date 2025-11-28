@@ -1,0 +1,125 @@
+body {
+  font-family: sans-serif;
+  padding: 2rem;
+  background: #f5f5f5;
+}
+
+.container {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 680px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.container h2 {
+  text-align: center;
+  margin: 0;
+}
+
+textarea {
+  width: 655px;
+  height: 40vh;
+  font-size: 16px;
+  line-height: 2;
+  border: 1px solid #ccc;
+  border-radius: 16px;
+  padding: 10px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 5px 10px;
+  font-size: 16px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.compare {
+  margin-top: 15px;
+  font-family: monospace;
+  line-height: 1.8;
+  word-break: break-all;
+}
+
+.correct {
+  color: green;
+}
+
+.wrong {
+  color: red;
+}
+
+.missing {
+  color: gray;
+}
+
+pre {
+  font-size: 16px;
+  overflow-y: scroll;
+  height: 40vh;
+  width: 655px;
+  white-space: pre-wrap;
+  line-height: 2;
+  border: 1px solid #ccc;
+  border-radius: 16px;
+  padding: 10px;
+}
+
+.timerButtons {
+  display: flex;
+  justify-content: center;
+}
+
+.timerButtons button {
+  margin: 0 5px;
+}
+
+.buttonArea {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.layout {
+  border-radius: 99px;
+  background-color: #BFE2B8;
+  color: #000;
+  padding: 10px 20px;
+}
+
+.layout:hover {
+  background-color: #9be28c;
+}
+
+select {
+  border-radius: 8px;
+  font-size: 16px;
+  padding: 4px;
+}
+
+#timer {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 20px;
+}
+
+#length {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 20px;
+}

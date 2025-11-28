@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>採点アプリ</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/timer.js"></script>
+  <script defer src="js/loader.js"></script>
+  <script defer src="js/score.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h2>文章入力スピード認定試験の採点アプリ</h2>
+    <div class="buttonArea">
+      <select id="textSelector">
+        <option value=""> 選択してください </option>
+      </select>
+      <button class="layout">レイアウト切り替え</button>
+    </div>
+    <div class="timerButtons">
+      <button id="start">スタート</button>
+      <button id="stop">ストップ</button>
+      <button id="reset">リセット</button>
+    </div>
+    <div id="length">文字数: 0文字</div>
+    <div id="timer">残り時間:10:00</div>
+    <pre id="displayArea"></pre>
+      
+    <textarea id="userInput" placeholder="ここに文章を入力してください"></textarea>
+    <div class="result" id="result"></div>
+    <div class="compare" id="compare"></div>
+    <button id="checkBtn">判定する</button>
+  </div>
+</body>
+</html>
