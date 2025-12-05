@@ -48,7 +48,7 @@ function calcEditPath(a, b) {
 }
 
 document.getElementById("checkBtn").addEventListener("click", () => {
-  const input = document.getElementById("userInput").value.trim();
+  const input = document.getElementById("userInput").value;
   const steps = calcEditPath(correct, input);
 
   let matchCount = 0;
